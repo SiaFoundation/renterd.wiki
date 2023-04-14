@@ -135,7 +135,7 @@ Response:
 
 The following are some sane settings you can use on the Zen testnet. 
 - "defragThreshold": 1000 Siacoin outputs before the wallet is defragmented
-- "ignoreRedundantIPs": false -> Limit number of contracts per IP subnet
+- "ignoreRedundantIPs": true on testnet, otherwise false
 - "maxDownTimeHours": 1 week of downtime before hosts get ignored
 - "scoreOverrides": {} -> no manual overrides
 - "set": "autopilot" -> name of the contract set used by the autopilot
