@@ -172,30 +172,6 @@ curl -u ":yourpassword" --location --request PUT 'localhost:9880/api/autopilot/c
 }'
 ```
 
-```bash
-curl -u ":yourpassword" --location --request PUT 'localhost:9980/api/autopilot/config' \
---data '{
-    "wallet": {
-        "defragThreshold": 1000
-    },
-    "hosts": {
-        "ignoreRedundantIPs": false,
-        "maxDowntimeHours": 0,
-        "scoreOverrides": {}
-    },
-    "contracts": {
-        "set": "autopilot",
-        "amount": 100,
-        "allowance": "1000000000000000000000000000", 
-        "period": 6048,                              
-        "renewWindow": 2016,
-        "download": 1099511627776,
-        "upload": 1099511627776,
-        "storage": 1099511627776
-    }
-}'
-```
-
 After updating the autopilot settings, the autopilot will start forming contracts. Eventually it will have formed 30 contracts. You can check the progress in either the UI's `contracts` tab or via the following command:
 ```bash
 curl -u ":asdf" --location 'localhost:9880/api/bus/contracts/active'
@@ -203,7 +179,8 @@ curl -u ":asdf" --location 'localhost:9880/api/bus/contracts/active'
 
 ## Uploading and Downloading
 
-TODO: WIP
+Before starting to upload data to the testnet, we recommend changing the redundancy settings used for uploads. You can either do that in the `configuration` tab of the UI or via the following command. It sets the total hosts used for an upload to 3 since the testnet has fewer hosts than the mainnet. 
+
 ```bash
 curl -u ":yourpassword" --location --request PUT 'localhost:9880/api/bus/setting/redundancy' \
 --data '{
@@ -211,3 +188,19 @@ curl -u ":yourpassword" --location --request PUT 'localhost:9880/api/bus/setting
     "totalShards": 3                            
 }'
 ```
+
+Afterwards we are ready to upload our first file. The easiest way to upload and download is via the UI's `files` tab. Alternatively you can use the following commands to upload a file to the path `/foo.txt` which contains the string `Hello World!`.
+ 
+```bash
+curl -u ":yourpassword" --location --request PUT 'localhost:9880/api/worker/objects/foo.txt' --header "Content-Type: application/octet-stream" --data-binary 'Hello World!'
+```
+
+Upon success, you can download the file again:
+```bash
+curl -u ":asdf" localhost:9880/api/worker/objects/foo.txt
+```
+Response
+```bash
+Hello World!%
+```
+
