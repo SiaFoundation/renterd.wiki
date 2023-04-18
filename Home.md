@@ -82,7 +82,7 @@ Congrats! You now have a running instance of `renterd` that is connected to the 
 
 After starting `renterd`, you can follow its initial blockchain syncing progress through the `Blockchain node` tab in the UI or using the `/consensus/state` endpoint like this:
 ```bash
-[~/renterd]$ curl -u ":yourapipassword" --location 'localhost:9880/api/bus/consensus/state'
+curl -u ":yourapipassword" --location 'localhost:9880/api/bus/consensus/state'
 ```
 Response:
 ```json
