@@ -102,7 +102,7 @@ Response:
 ```
 In the UI the balance should update in the `wallet` tab.
 
-## Forming contracts
+### Forming contracts
 
 For `renterd` to actually start forming contracts automatically, we need to configure the autopilot. The autopilot is responsible for keeping `renterd` operational given its configuration. In the UI, the settings can be found in the `autopilot` tab. If you are using the CLI, you can view the current configuration using the corresponding endpoint:
 
@@ -177,7 +177,7 @@ After updating the autopilot settings, the autopilot will start forming contract
 curl -u ":asdf" --location 'localhost:9880/api/bus/contracts/active'
 ```
 
-## Uploading and Downloading
+### Uploading and Downloading
 
 Before starting to upload data to the testnet, we recommend changing the redundancy settings used for uploads. You can either do that in the `configuration` tab of the UI or via the following command. It sets the total hosts used for an upload to 3 since the testnet has fewer hosts than the mainnet. 
 
