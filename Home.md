@@ -147,18 +147,20 @@ Response:
 ```
 
 The following are some sane settings you can use on the Zen testnet. 
-- "defragThreshold": 1000 Siacoin outputs before the wallet is defragmented
-- "ignoreRedundantIPs": true on testnet, otherwise false
-- "maxDownTimeHours": 1 week of downtime before hosts get ignored
-- "scoreOverrides": {} -> no manual overrides
-- "set": "autopilot" -> name of the contract set used by the autopilot
-- "amount": 30 -> keep a set of 30 contracts
-- "allowance": 1000 Siacoins
-- "period": 6 week contract periods before they expire
-- "renewWindow": 2 weeks before the end of a contract period we start renewing them
-- "download": 10 GB of expected downloads per period
-- "upload": 10 GB of expected uploads per period
-- "storage": 10 GB of expected stored data per period 
+| Field | Value | Description |
+| ------| ------| ------------|
+| defragThreshold | 1000 | Siacoin outputs before the wallet is defragmented
+| ignoreRedundantIPs | true | Allow hosts from the same subnet (only allow on testnet)
+| maxDownTimeHours | 168 | allow one week of downtime before hosts get removed
+| scoreOverrides | {} | no manual overrides
+| set | autopilot | name of the contract set used by the autopilot
+| amount | 10 | keep a set of contracts with 10 unique hosts
+| allowance | 1000000000000000000000000000 |  1000 Siacoins (1KS)
+| period | 6048 | 6 weeks `(6 * 24 * 7 * 6)` contract periods before they expire
+| renewWindow | 2016 | 2 weeks `(6 * 24 * 7 * 2)` before the end of a contract period we start renewing them
+| download | 10000000000 | 10 GB of expected downloads per period
+| upload | 10000000000 |  10 GB of expected uploads per period
+| storage | 10000000000| 10 GB of expected stored data per period
 
 You can either use the UI to set these or run the following command from your CLI.
 ```bash
