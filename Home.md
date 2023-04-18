@@ -66,7 +66,7 @@ Seed phrase: impulse paper myself burden elegant adapt lyrics cruel cargo warrio
 Finally we are ready to launch `renterd` with the following command. You can choose any API password you'd like. For the seed, provide the one that you received from the previous command.
 
 ```bash
-./renters
+./renterd
 ```
 Output:
 ```bash
