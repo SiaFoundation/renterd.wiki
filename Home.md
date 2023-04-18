@@ -23,12 +23,14 @@ First we need to install `renterd`. Right now this can be done using any of the 
 
 #### Downloading the Binary
 
-// TODO: WIP
+At this time `renterd` binaries are not yet available on the website. But you can download recent binaries from the [build artifacts](https://github.com/SiaFoundation/renterd/suites/12287852932/artifacts/650990876) on GitHub.
+
+You can find all build artifacts [here](https://github.com/SiaFoundation/renterd/actions/workflows/publish%20-%20zen.yml). The "Publish" tab contains mainnet binaries and the "Zen Testnet" tab contains testnet binaries. We generally recommend using recent artifacts from runs marked `stable`.
 
 #### Building from Source 
 ```bash
 # Clone the repository
-git clone git@github.com:SiaFoundation/renterd.git
+git clone https://github.com/SiaFoundation/renterd.git
 cd renterd
 
 # (Optional) Check out the stable branch
@@ -37,6 +39,17 @@ git checkout stable
 # Build the binary. If you want to use the production network drop the '-tags="testnet"'
 go build -tags="testnet" -o ./ ./...
 ```
+
+#### Using Docker
+
+We also host [official docker images](https://github.com/SiaFoundation/renterd/pkgs/container/renterd). At this time we automatically build `master`, `stable`, `master-testnet` and `stable-testnet` images.
+
+e.g. you can run `renterd` with the following command assuming you already have a seed. Continue reading to find out how to obtain a seed. 
+```bash
+docker run -d --name renterd -e RENTERD_API_PASSWORD="<PASSWORD>" -e RENTERD_SEED="<SEED>" -p 127.0.0.1:9880:9880/tcp -p :9881:9981/tcp ghcr.io/siafoundation/renterd:stable-testnet
+```
+
+#### Starting the Renter
 
 The next step is creating a seed. The seed needs to be kept secret at all times. This should return something like the following output. (NOTE: The seed is only an example and is not meant to be used. Use the one from your own output)
 
