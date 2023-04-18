@@ -120,7 +120,7 @@ In the UI the balance should update in the `wallet` tab.
 For `renterd` to actually start forming contracts automatically, we need to configure the autopilot. The autopilot is responsible for keeping `renterd` operational given its configuration. In the UI, the settings can be found in the `autopilot` tab. If you are using the CLI, you can view the current configuration using the corresponding endpoint:
 
 ```bash
-curl -u ":asdf" --location 'localhost:9880/api/autopilot/config'
+curl -u ":yourapipassword" --location 'localhost:9880/api/autopilot/config'
 ```
 Response:
 ```json
@@ -187,7 +187,7 @@ curl -u ":yourpassword" --location --request PUT 'localhost:9880/api/autopilot/c
 
 After updating the autopilot settings, the autopilot will start forming contracts. Eventually it will have formed 30 contracts. You can check the progress in either the UI's `contracts` tab or via the following command:
 ```bash
-curl -u ":asdf" --location 'localhost:9880/api/bus/contracts/active'
+curl -u ":yourapipassword" --location 'localhost:9880/api/bus/contracts/active'
 ```
 
 ### Uploading and Downloading
@@ -210,7 +210,7 @@ curl -u ":yourpassword" --location --request PUT 'localhost:9880/api/worker/obje
 
 Upon success, you can download the file again:
 ```bash
-curl -u ":asdf" localhost:9880/api/worker/objects/foo.txt
+curl -u ":yourapipassword" localhost:9880/api/worker/objects/foo.txt
 ```
 Response
 ```bash
