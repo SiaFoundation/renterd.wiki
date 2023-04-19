@@ -274,7 +274,7 @@ curl -u ":[[ API PASSWORD HERE ]]" localhost:9880/api/bus/contracts/active
 Create a dummy file or choose a file you want to upload:
 
 ```bash
-echo "Hello World!" > foo.txt
+echo "Hello World" > foo.txt
 ```
 
 ### Step 2: Upload the file to the network
@@ -300,7 +300,7 @@ curl -u ":[[ API PASSWORD HERE ]]" localhost:9880/api/worker/objects/foo.txt
 Response
 
 ```bash
-Hello World!
+Hello World
 ```
 
 ## Docker
