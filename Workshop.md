@@ -1,6 +1,3 @@
-# Renterd Workshop
-
-
 Welcome to the renterd workshop, in this workshop you will learn about the Sia Network and how to leverage the `renterd` software to store data on our decentralised cloud storage network called Sia.
 
 :warning: | this page is WIP and will be updated as the `renterd` software evolves
