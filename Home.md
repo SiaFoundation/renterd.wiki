@@ -219,3 +219,12 @@ Response
 Hello World!%
 ```
 
+## Docker
+
+We also host [official docker images](https://github.com/SiaFoundation/renterd/pkgs/container/renterd). At this time we automatically build `master`, `stable`, `master-testnet` and `stable-testnet` images.
+
+You can run `renterd` with the following command assuming you already have a seed. See [here](#Step-2-Generate-a-wallet-seed) how to obtain a seed.
+
+```bash
+docker run -d --name renterd -e RENTERD_API_PASSWORD="<PASSWORD>" -e RENTERD_SEED="<SEED>" -p 127.0.0.1:9880:9880/tcp -p :9881:9981/tcp ghcr.io/siafoundation/renterd:stable-testnet
+```
