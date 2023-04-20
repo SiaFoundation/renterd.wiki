@@ -59,8 +59,8 @@ You can find all build artifacts [here](https://github.com/SiaFoundation/renterd
 For the workshop, we will build from source and compile to source code into an executable binary.
 
 ```bash
-# clone the stable branch of the renterd source code and cd into it
-git clone --branch stable https://github.com/SiaFoundation/renterd.git && cd renterd
+# clone the master branch of the renterd source code and cd into it
+git clone --branch master https://github.com/SiaFoundation/renterd.git && cd renterd
 
 # build the binary and specify the test network
 go build -tags="testnet" -o ./ ./...
