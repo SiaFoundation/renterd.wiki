@@ -89,7 +89,7 @@ You can generate a seed using Ian Coleman's [excellent seed generator](https://i
 Finally we are ready to launch the `renterd` executable. After launching the daemon will ask you for an API password and the wallet seed you just generated. You can choose any API password you want but for the purpose of this workshop we advise you to just use 'test' or something that is easy to remember.
 
 ```bash
-./renterd
+./renterd --autopilot.scannerInterval=2m --autopilot.heartbeat=1m
 
 # output:
 # renterd v0.1.0
