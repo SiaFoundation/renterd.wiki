@@ -76,9 +76,9 @@ You can generate a seed using Ian Coleman's [excellent seed generator](https://i
 ./renterd seed
 
 # output:
-renterd v0.1.0
-Network Testnet-Zen
-Seed phrase: [[ your seed will be displayed here ]]
+# renterd v0.1.0
+# Network Testnet-Zen
+# Seed phrase: [[ your seed will be displayed here ]]
 ```
 
 :bangbang: | Do not use this seed for any other purpose than this workshop.
@@ -92,12 +92,12 @@ Finally we are ready to launch the `renterd` executable. After launching the dae
 ./renterd
 
 # output:
-renterd v0.1.0
-Network Testnet-Zen
-Enter API password: 
-Enter wallet seed: 
-api: Listening on 127.0.0.1:9880
-bus: Listening on localhost:9881
+# renterd v0.1.0
+# Network Testnet-Zen
+# Enter API password: 
+# Enter wallet seed: 
+# api: Listening on 127.0.0.1:9880
+# bus: Listening on localhost:9881
 ```
 
 :tada: | Congrats! You now have a running instance of `renterd` that is connected to the [Zen Testnet](https://zen.sia.tech). Browse to http://localhost:9880 and enter your API password to navigate to the UI. 
