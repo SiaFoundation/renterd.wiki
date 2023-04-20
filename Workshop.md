@@ -207,7 +207,7 @@ curl -u ":[[ API PASSWORD HERE ]]" -X PUT localhost:9880/api/autopilot/config --
         "defragThreshold": 1000
     },
     "hosts": {
-        "ignoreRedundantIPs": false,
+        "ignoreRedundantIPs": true,
         "maxDowntimeHours": 168,
         "scoreOverrides": {}
     },
